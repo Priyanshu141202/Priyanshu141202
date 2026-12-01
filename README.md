@@ -172,14 +172,6 @@ I love exploring new technologies and experimenting with AI and LLMs to turn ide
 
 ---
 
-## 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Priyanshu141202&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
 <p align="center">
   Open to backend and AI engineering conversations. Reach me on LinkedIn or email.
 </p>
